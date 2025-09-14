@@ -9,5 +9,5 @@ A simple and intuitive calculator application that performs basic arithmetic ope
 - Keyboard input support
 - Clear/reset functionality
 - Error handling for invalid inputs (e.g. divide by zero)
-- Responsive design (if GUI-based)
+
 
