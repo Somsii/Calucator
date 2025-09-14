@@ -1,7 +1,7 @@
 # Calculator
   # 🧮 Calculator App
 
-A simple and intuitive calculator application that performs basic arithmetic operations. Designed for quick calculations and easy integration into larger projects.
+A simple and intuitive calculator application that performs basic arithmetic operations. Designed for quick calculations.
 
 ## 🚀 Features
 
